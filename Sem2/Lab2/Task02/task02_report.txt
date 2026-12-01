@@ -1,0 +1,205 @@
+===== ОТЧЁТ ПО СБОРКЕ Task02 (ЛР #22, задание 2) =====
+Дата:    Tue Dec  1 22:43:11 +03 2026
+Каталог: /home/dev/linux-labs/Sem2/Lab2/Task02
+
+--- 1. Исходные файлы (.c) ---
+-rw-r--r-- 1 dev dev 1108 Dec  1 22:05 task02.c
+-rw-r--r-- 1 dev dev  984 Dec  1 22:17 task02_execve2.c
+-rw-r--r-- 1 dev dev 3333 Dec  1 22:21 task02_execve3.c
+-rw-r--r-- 1 dev dev 2845 Dec  1 22:32 task02_forkexec.c
+-rw-r--r-- 1 dev dev 1155 Dec  1 22:12 task02_newprog.c
+
+--- 2. Препроцессор (.i) ---
+-rw-r--r-- 1 dev dev  57137 Dec  1 22:40 task02.i
+-rw-r--r-- 1 dev dev  57580 Dec  1 22:40 task02_execve2.i
+-rw-r--r-- 1 dev dev 102391 Dec  1 22:40 task02_execve3.i
+-rw-r--r-- 1 dev dev 102008 Dec  1 22:40 task02_forkexec.i
+-rw-r--r-- 1 dev dev  56442 Dec  1 22:40 task02_newprog.i
+
+--- 3. Ассемблер (.s) ---
+-rw-r--r-- 1 dev dev 14857 Dec  1 22:40 task02.s
+-rw-r--r-- 1 dev dev 15085 Dec  1 22:40 task02_execve2.s
+-rw-r--r-- 1 dev dev 24436 Dec  1 22:40 task02_execve3.s
+-rw-r--r-- 1 dev dev 22993 Dec  1 22:40 task02_forkexec.s
+-rw-r--r-- 1 dev dev 15432 Dec  1 22:40 task02_newprog.s
+
+--- 4. Объектные файлы (.o) ---
+-rw-r--r-- 1 dev dev  7792 Dec  1 22:40 task02.o
+-rw-r--r-- 1 dev dev  7904 Dec  1 22:40 task02_execve2.o
+-rw-r--r-- 1 dev dev 11488 Dec  1 22:40 task02_execve3.o
+-rw-r--r-- 1 dev dev 11328 Dec  1 22:40 task02_forkexec.o
+-rw-r--r-- 1 dev dev  7960 Dec  1 22:40 task02_newprog.o
+
+--- 5. Исполняемые файлы ---
+-rwxr-xr-x 1 dev dev 19296 Dec  1 22:40 task02
+-rwxr-xr-x 1 dev dev 19256 Dec  1 22:40 task02_execve2
+-rwxr-xr-x 1 dev dev 20296 Dec  1 22:40 task02_execve3
+-rwxr-xr-x 1 dev dev 20336 Dec  1 22:40 task02_forkexec
+-rwxr-xr-x 1 dev dev 19192 Dec  1 22:40 task02_newprog
+
+--- 6. Форматы файлов (команда file) ---
+task02.c:          C source, Unicode text, UTF-8 text
+task02_execve2.c:  C source, Unicode text, UTF-8 text
+task02_execve3.c:  C source, Unicode text, UTF-8 text
+task02_forkexec.c: C source, Unicode text, UTF-8 text
+task02_newprog.c:  C source, Unicode text, UTF-8 text
+task02.i:          C source, Unicode text, UTF-8 text
+task02_execve2.i:  C source, ASCII text
+task02_execve3.i:  C source, ASCII text
+task02_forkexec.i: C source, ASCII text
+task02_newprog.i:  C source, Unicode text, UTF-8 text
+task02.s:          assembler source, ASCII text
+task02_execve2.s:  assembler source, ASCII text
+task02_execve3.s:  assembler source, ASCII text, with very long lines (389)
+task02_forkexec.s: assembler source, ASCII text
+task02_newprog.s:  assembler source, ASCII text
+task02.o:          ELF 64-bit LSB relocatable, x86-64, version 1 (SYSV), with debug_info, not stripped
+task02_execve2.o:  ELF 64-bit LSB relocatable, x86-64, version 1 (SYSV), with debug_info, not stripped
+task02_execve3.o:  ELF 64-bit LSB relocatable, x86-64, version 1 (SYSV), with debug_info, not stripped
+task02_forkexec.o: ELF 64-bit LSB relocatable, x86-64, version 1 (SYSV), with debug_info, not stripped
+task02_newprog.o:  ELF 64-bit LSB relocatable, x86-64, version 1 (SYSV), with debug_info, not stripped
+task02:            ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=57c3ba196ba8c996fa5105b886269bebf3ccad50, for GNU/Linux 3.2.0, with debug_info, not stripped
+task02_newprog:    ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=0337368664a38a1bdac32fa5e72d2aef487619f8, for GNU/Linux 3.2.0, with debug_info, not stripped
+task02_execve2:    ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=3bfed5a71276aa6e0ab1ca349d0ddd33451aef29, for GNU/Linux 3.2.0, with debug_info, not stripped
+task02_execve3:    ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=a30ab796ec5e590cc250f4eef62a497786a03f99, for GNU/Linux 3.2.0, with debug_info, not stripped
+task02_forkexec:   ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=a65790160b27fab819277d3d1269fccf66b549d0, for GNU/Linux 3.2.0, with debug_info, not stripped
+
+--- 7. Количество строк (.c / .i / .s) ---
+    25 task02.c
+    23 task02_execve2.c
+    73 task02_execve3.c
+    75 task02_forkexec.c
+    33 task02_newprog.c
+  2473 task02.i
+  2475 task02_execve2.i
+  4456 task02_execve3.i
+  4454 task02_forkexec.i
+  2445 task02_newprog.i
+  1028 task02.s
+  1045 task02_execve2.s
+  1569 task02_execve3.s
+  1525 task02_forkexec.s
+  1050 task02_newprog.s
+ 22749 total
+
+--- 8. Свой код внутри файлов препроцессора (.i) ---
+### task02.i — где начинается main():
+2443:int main(void)
+### task02.i — хвост файла (собственно код программы):
+# 17 "task02.c" 3 4
+          stdout
+# 17 "task02.c"
+                );
+
+    execve("/bin/uname", uname_args, environ);
+
+
+
+    fprintf(
+# 23 "task02.c" 3 4
+           stderr
+# 23 "task02.c"
+                 , "execve error: %s\n", strerror(
+# 23 "task02.c" 3 4
+                                                  (*__errno_location ())
+# 23 "task02.c"
+                                                       ));
+    return 1;
+}
+
+### task02_execve2.i — где начинается main():
+2442:int main(void)
+### task02_execve2.i — хвост файла (собственно код программы):
+    fflush(
+# 16 "task02_execve2.c" 3 4
+          stdout
+# 16 "task02_execve2.c"
+                );
+
+
+    execve("./task02_newprog", newprog_args, newprog_envp);
+
+    fprintf(
+# 21 "task02_execve2.c" 3 4
+           stderr
+# 21 "task02_execve2.c"
+                 , "execve error: %s\n", strerror(
+# 21 "task02_execve2.c" 3 4
+                                                  (*__errno_location ())
+# 21 "task02_execve2.c"
+                                                       ));
+    return 1;
+}
+
+### task02_execve3.i — где начинается main():
+4406:int main(void)
+### task02_execve3.i — хвост файла (собственно код программы):
+
+
+    const char *browser = "/usr/bin/wslview";
+    if (access(browser, 
+# 65 "task02_execve3.c" 3 4
+                       1
+# 65 "task02_execve3.c"
+                           ) != 0)
+        browser = "/usr/bin/xdg-open";
+    char *browser_args[] = { "wslview", "https://github.com/Viveer123/linux-labs", 
+# 67 "task02_execve3.c" 3 4
+                                                                                  ((void *)0) 
+# 67 "task02_execve3.c"
+                                                                                       };
+    launch("браузер", browser, browser_args, environ);
+
+    printf("task02_execve3: все микросервисы отработали, родитель %d завершается\n",
+           getpid());
+    return 0;
+}
+
+### task02_forkexec.i — где начинается main():
+4333:int main(void)
+### task02_forkexec.i — хвост файла (собственно код программы):
+# 71 "task02_forkexec.c" 3 4
+                    (((
+# 71 "task02_forkexec.c"
+                    status
+# 71 "task02_forkexec.c" 3 4
+                    ) & 0x7f) == 0) 
+# 71 "task02_forkexec.c"
+                                      ? 
+# 71 "task02_forkexec.c" 3 4
+                                        (((
+# 71 "task02_forkexec.c"
+                                        status
+# 71 "task02_forkexec.c" 3 4
+                                        ) & 0xff00) >> 8) 
+# 71 "task02_forkexec.c"
+                                                            : -1);
+
+    printf("parent %d: все потомки завершены\n", getpid());
+    return 0;
+}
+
+### task02_newprog.i — где начинается main():
+2414:int main(int argc, char **argv)
+### task02_newprog.i — хвост файла (собственно код программы):
+        printf("(окружение пустое — execve() получил NULL)\n");
+
+    printf("ARGUMENTS:\n");
+    for (i = 0; i < argc; i++)
+        printf("argv[%d]=%s\n", i, argv[i]);
+
+
+    printf("New PID: %d, PPID: %d\n", getpid(), getppid());
+    fflush(
+# 26 "task02_newprog.c" 3 4
+          stdout
+# 26 "task02_newprog.c"
+                );
+
+
+    if (argc > 1 && strcmp(argv[1], "--hold") == 0)
+        sleep(5);
+
+    return 0;
+}
+
