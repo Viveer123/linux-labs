@@ -1,0 +1,10 @@
+# Артефакты сборки задания 2
+*.i
+*.s
+*.o
+task02
+task02_newprog
+task02_execve2
+task02_execve3
+task02_forkexec
+task02_notes.txt
