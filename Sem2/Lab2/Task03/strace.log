@@ -1,0 +1,100 @@
+1317  execve("./microservices", ["./microservices"], 0x7ffdfe416fe8 /* 26 vars */) = 0
+1317  clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x7960bdadba10) = 1318
+1317  clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD <unfinished ...>
+1318  execve("/usr/local/sbin/cal", ["cal"], 0x7ffd2dc12e28 /* 26 vars */) = -1 ENOENT (No such file or directory)
+1317  <... clone resumed>, child_tidptr=0x7960bdadba10) = 1319
+1318  execve("/usr/local/bin/cal", ["cal"], 0x7ffd2dc12e28 /* 26 vars */) = -1 ENOENT (No such file or directory)
+1318  execve("/usr/sbin/cal", ["cal"], 0x7ffd2dc12e28 /* 26 vars */) = -1 ENOENT (No such file or directory)
+1318  execve("/usr/bin/cal", ["cal"], 0x7ffd2dc12e28 /* 26 vars */ <unfinished ...>
+1317  clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD <unfinished ...>
+1319  execve("/usr/local/sbin/explorer.exe", ["explorer.exe", "https://www.google.com"], 0x7ffd2dc12e28 /* 26 vars */) = -1 ENOENT (No such file or directory)
+1317  <... clone resumed>, child_tidptr=0x7960bdadba10) = 1320
+1319  execve("/usr/local/bin/explorer.exe", ["explorer.exe", "https://www.google.com"], 0x7ffd2dc12e28 /* 26 vars */ <unfinished ...>
+1318  <... execve resumed>)             = 0
+1319  <... execve resumed>)             = -1 ENOENT (No such file or directory)
+1319  execve("/usr/sbin/explorer.exe", ["explorer.exe", "https://www.google.com"], 0x7ffd2dc12e28 /* 26 vars */) = -1 ENOENT (No such file or directory)
+1317  clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD <unfinished ...>
+1319  execve("/usr/bin/explorer.exe", ["explorer.exe", "https://www.google.com"], 0x7ffd2dc12e28 /* 26 vars */) = -1 ENOENT (No such file or directory)
+1320  execve("/usr/local/sbin/explorer.exe", ["explorer.exe", "."], 0x7ffd2dc12e28 /* 26 vars */) = -1 ENOENT (No such file or directory)
+1319  execve("/sbin/explorer.exe", ["explorer.exe", "https://www.google.com"], 0x7ffd2dc12e28 /* 26 vars */ <unfinished ...>
+1320  execve("/usr/local/bin/explorer.exe", ["explorer.exe", "."], 0x7ffd2dc12e28 /* 26 vars */) = -1 ENOENT (No such file or directory)
+1319  <... execve resumed>)             = -1 ENOENT (No such file or directory)
+1317  <... clone resumed>, child_tidptr=0x7960bdadba10) = 1321
+1320  execve("/usr/sbin/explorer.exe", ["explorer.exe", "."], 0x7ffd2dc12e28 /* 26 vars */ <unfinished ...>
+1319  execve("/bin/explorer.exe", ["explorer.exe", "https://www.google.com"], 0x7ffd2dc12e28 /* 26 vars */ <unfinished ...>
+1320  <... execve resumed>)             = -1 ENOENT (No such file or directory)
+1320  execve("/usr/bin/explorer.exe", ["explorer.exe", "."], 0x7ffd2dc12e28 /* 26 vars */ <unfinished ...>
+1319  <... execve resumed>)             = -1 ENOENT (No such file or directory)
+1320  <... execve resumed>)             = -1 ENOENT (No such file or directory)
+1320  execve("/sbin/explorer.exe", ["explorer.exe", "."], 0x7ffd2dc12e28 /* 26 vars */ <unfinished ...>
+1319  execve("/usr/games/explorer.exe", ["explorer.exe", "https://www.google.com"], 0x7ffd2dc12e28 /* 26 vars */ <unfinished ...>
+1320  <... execve resumed>)             = -1 ENOENT (No such file or directory)
+1320  execve("/bin/explorer.exe", ["explorer.exe", "."], 0x7ffd2dc12e28 /* 26 vars */ <unfinished ...>
+1319  <... execve resumed>)             = -1 ENOENT (No such file or directory)
+1317  wait4(1318 <unfinished ...>
+1320  <... execve resumed>)             = -1 ENOENT (No such file or directory)
+1319  execve("/usr/local/games/explorer.exe", ["explorer.exe", "https://www.google.com"], 0x7ffd2dc12e28 /* 26 vars */ <unfinished ...>
+1320  execve("/usr/games/explorer.exe", ["explorer.exe", "."], 0x7ffd2dc12e28 /* 26 vars */ <unfinished ...>
+1321  execve("/usr/local/sbin/nano", ["nano", "editor-demo.txt"], 0x7ffd2dc12e28 /* 26 vars */ <unfinished ...>
+1319  <... execve resumed>)             = -1 ENOENT (No such file or directory)
+1320  <... execve resumed>)             = -1 ENOENT (No such file or directory)
+1321  <... execve resumed>)             = -1 ENOENT (No such file or directory)
+1319  execve("/usr/lib/wsl/lib/explorer.exe", ["explorer.exe", "https://www.google.com"], 0x7ffd2dc12e28 /* 26 vars */ <unfinished ...>
+1321  execve("/usr/local/bin/nano", ["nano", "editor-demo.txt"], 0x7ffd2dc12e28 /* 26 vars */ <unfinished ...>
+1320  execve("/usr/local/games/explorer.exe", ["explorer.exe", "."], 0x7ffd2dc12e28 /* 26 vars */ <unfinished ...>
+1321  <... execve resumed>)             = -1 ENOENT (No such file or directory)
+1319  <... execve resumed>)             = -1 ENOENT (No such file or directory)
+1320  <... execve resumed>)             = -1 ENOENT (No such file or directory)
+1321  execve("/usr/sbin/nano", ["nano", "editor-demo.txt"], 0x7ffd2dc12e28 /* 26 vars */ <unfinished ...>
+1320  execve("/usr/lib/wsl/lib/explorer.exe", ["explorer.exe", "."], 0x7ffd2dc12e28 /* 26 vars */ <unfinished ...>
+1319  execve("/mnt/c/Program Files/Common Files/Oracle/Java/javapath/explorer.exe", ["explorer.exe", "https://www.google.com"], 0x7ffd2dc12e28 /* 26 vars */ <unfinished ...>
+1320  <... execve resumed>)             = -1 ENOENT (No such file or directory)
+1320  execve("/mnt/c/Program Files/Common Files/Oracle/Java/javapath/explorer.exe", ["explorer.exe", "."], 0x7ffd2dc12e28 /* 26 vars */ <unfinished ...>
+1321  <... execve resumed>)             = -1 ENOENT (No such file or directory)
+1321  execve("/usr/bin/nano", ["nano", "editor-demo.txt"], 0x7ffd2dc12e28 /* 26 vars */) = 0
+1319  <... execve resumed>)             = -1 ENOENT (No such file or directory)
+1319  execve("/mnt/c/php 8.4/explorer.exe", ["explorer.exe", "https://www.google.com"], 0x7ffd2dc12e28 /* 26 vars */) = -1 ENOENT (No such file or directory)
+1320  <... execve resumed>)             = -1 ENOENT (No such file or directory)
+1320  execve("/mnt/c/php 8.4/explorer.exe", ["explorer.exe", "."], 0x7ffd2dc12e28 /* 26 vars */ <unfinished ...>
+1319  execve("/mnt/d/Programs/bin/explorer.exe", ["explorer.exe", "https://www.google.com"], 0x7ffd2dc12e28 /* 26 vars */ <unfinished ...>
+1320  <... execve resumed>)             = -1 ENOENT (No such file or directory)
+1320  execve("/mnt/d/Programs/bin/explorer.exe", ["explorer.exe", "."], 0x7ffd2dc12e28 /* 26 vars */ <unfinished ...>
+1319  <... execve resumed>)             = -1 ENOENT (No such file or directory)
+1319  execve("/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath/explorer.exe", ["explorer.exe", "https://www.google.com"], 0x7ffd2dc12e28 /* 26 vars */ <unfinished ...>
+1320  <... execve resumed>)             = -1 ENOENT (No such file or directory)
+1320  execve("/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath/explorer.exe", ["explorer.exe", "."], 0x7ffd2dc12e28 /* 26 vars */ <unfinished ...>
+1319  <... execve resumed>)             = -1 ENOENT (No such file or directory)
+1319  execve("/mnt/c/Program Files/OpenJDK/jdk-8.0.262.10-hotspot/bin/explorer.exe", ["explorer.exe", "https://www.google.com"], 0x7ffd2dc12e28 /* 26 vars */ <unfinished ...>
+1320  <... execve resumed>)             = -1 ENOENT (No such file or directory)
+1320  execve("/mnt/c/Program Files/OpenJDK/jdk-8.0.262.10-hotspot/bin/explorer.exe", ["explorer.exe", "."], 0x7ffd2dc12e28 /* 26 vars */) = -1 ENOENT (No such file or directory)
+1320  execve("/mnt/c/ProgramData/Oracle/Java/javapath/explorer.exe", ["explorer.exe", "."], 0x7ffd2dc12e28 /* 26 vars */ <unfinished ...>
+1319  <... execve resumed>)             = -1 ENOENT (No such file or directory)
+1319  execve("/mnt/c/ProgramData/Oracle/Java/javapath/explorer.exe", ["explorer.exe", "https://www.google.com"], 0x7ffd2dc12e28 /* 26 vars */ <unfinished ...>
+1318  exit_group(0)                     = ?
+1318  +++ exited with 0 +++
+1317  <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 1318
+1320  <... execve resumed>)             = -1 ENOENT (No such file or directory)
+1317  --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=1318, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+1320  execve("/mnt/c/Windows/explorer.exe", ["explorer.exe", "."], 0x7ffd2dc12e28 /* 26 vars */ <unfinished ...>
+1317  wait4(1319 <unfinished ...>
+1319  <... execve resumed>)             = -1 ENOENT (No such file or directory)
+1319  execve("/mnt/c/Windows/explorer.exe", ["explorer.exe", "https://www.google.com"], 0x7ffd2dc12e28 /* 26 vars */ <unfinished ...>
+1320  <... execve resumed>)             = 0
+1319  <... execve resumed>)             = 0
+1320  exit_group(1)                     = ?
+1320  +++ exited with 1 +++
+1317  <... wait4 resumed>, 0x7ffd2dc12bf4, 0, NULL) = ? ERESTARTSYS (To be restarted if SA_RESTART is set)
+1317  --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=1320, si_uid=1000, si_status=1, si_utime=0, si_stime=1 /* 0.01 s */} ---
+1317  wait4(1319 <unfinished ...>
+1319  exit_group(1)                     = ?
+1319  +++ exited with 1 +++
+1317  <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 1}], 0, NULL) = 1319
+1317  --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=1319, si_uid=1000, si_status=1, si_utime=0, si_stime=0} ---
+1317  wait4(1320, [{WIFEXITED(s) && WEXITSTATUS(s) == 1}], 0, NULL) = 1320
+1317  wait4(1321 <unfinished ...>
+1321  exit_group(0)                     = ?
+1321  +++ exited with 0 +++
+1317  <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 1321
+1317  --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=1321, si_uid=1000, si_status=0, si_utime=0, si_stime=2 /* 0.02 s */} ---
+1317  exit_group(0)                     = ?
+1317  +++ exited with 0 +++
