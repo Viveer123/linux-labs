@@ -1,0 +1,6 @@
+*.o
+*.i
+*.s
+Task01/task01
+Task02/task02
+build/
